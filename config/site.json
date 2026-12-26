@@ -1,0 +1,31 @@
+{
+  "site_id": "site-001",
+  "site_name": "Pilot Road",
+  "video_fps_hint": 29.97002997002997,
+  "annotation_image_size": [
+    1400,
+    787
+  ],
+  "audit": {
+    "grid_resolution_m": 0.1,
+    "required_clear_width_m": 1.8,
+    "window_s": 5.0,
+    "required_width_reference": "Provisional demo width (1.8 m); IRC:103-2022 site classification and requirement not yet verified"
+  },
+  "calibration": {
+    "image_points": [],
+    "world_points": []
+  },
+  "zones": {
+    "walking_zone_xy": [],
+    "carriageway_xy": [],
+    "muz_xy": [],
+    "crossing_zones_xy": []
+  },
+  "portals": {
+    "start_xy": [],
+    "end_xy": []
+  },
+  "obstructions": [],
+  "notes": "Confirm site-specific required walking width against applicable guidance and field conditions."
+}

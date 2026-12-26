@@ -1,0 +1,8 @@
+point_id,image_point_description,ground_x_m,ground_y_m,independent_width_check_m,notes
+P1,first clicked ground control point,0,0,,
+P2,second clicked ground control point,L,0,,Replace L with measured rectangle length in metres
+P3,third clicked ground control point,L,B,,Replace L and B with measured length and width in metres
+P4,fourth clicked ground control point,0,B,,Replace B with measured rectangle width in metres
+W1,independent width-check position,,,,Enter a tape-measured width in independent_width_check_m
+W2,independent width-check position,,,,Enter a tape-measured width in independent_width_check_m
+W3,independent width-check position,,,,Enter a tape-measured width in independent_width_check_m

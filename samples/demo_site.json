@@ -1,0 +1,51 @@
+{
+  "site_id": "demo-20m-footpath",
+  "site_name": "Synthetic 20 m footpath corridor (algorithm test only)",
+  "video_fps_hint": 25.0,
+  "annotation_image_size": [1280, 720],
+  "audit": {
+    "grid_resolution_m": 0.1,
+    "required_clear_width_m": 1.8,
+    "required_width_reference": "Synthetic test threshold only; not an IRC recommendation",
+    "window_s": 5.0
+  },
+  "calibration": {
+    "image_points": [[100, 100], [1100, 100], [1100, 300], [100, 300]],
+    "world_points": [[0, 0], [20, 0], [20, 2.2], [0, 2.2]]
+  },
+  "zones": {
+    "walking_zone_xy": [[0, 0], [20, 0], [20, 2.2], [0, 2.2]],
+    "carriageway_xy": [[0, 2.2], [20, 2.2], [20, 8], [0, 8]],
+    "muz_xy": [],
+    "crossing_zones_xy": []
+  },
+  "portals": {
+    "start_xy": [1.5, 1.1],
+    "end_xy": [18.5, 1.1]
+  },
+  "obstructions": [
+    {
+      "id": "O1",
+      "label": "Illustrative parked two-wheeler footprint",
+      "category": "parking",
+      "polygon_xy": [[8.5, 0], [10.0, 0], [10.0, 1.0], [8.5, 1.0]],
+      "start_s": 0,
+      "end_s": 60,
+      "confirmed": true,
+      "source": "synthetic_example",
+      "notes": "Synthetic geometry only; not a field observation."
+    },
+    {
+      "id": "O2",
+      "label": "Illustrative stall/storage footprint",
+      "category": "vending",
+      "polygon_xy": [[8.5, 1.0], [10.0, 1.0], [10.0, 2.2], [8.5, 2.2]],
+      "start_s": 0,
+      "end_s": 60,
+      "confirmed": true,
+      "source": "synthetic_example",
+      "notes": "Synthetic geometry only; not a field observation."
+    }
+  ],
+  "notes": "Algorithm demonstration only. The geometry and obstruction examples are fictional. Replace with a calibrated field site before claiming real results."
+}

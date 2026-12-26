@@ -1,0 +1,28 @@
+{
+  "site_id": "site-001",
+  "site_name": "Pilot footpath segment",
+  "video_fps_hint": 25.0,
+  "annotation_image_size": [1920, 1080],
+  "audit": {
+    "grid_resolution_m": 0.1,
+    "required_clear_width_m": 0.0,
+    "required_width_reference": "REQUIRED: enter the verified site-specific criterion before running the audit",
+    "window_s": 5.0
+  },
+  "calibration": {
+    "image_points": [],
+    "world_points": []
+  },
+  "zones": {
+    "walking_zone_xy": [],
+    "carriageway_xy": [],
+    "muz_xy": [],
+    "crossing_zones_xy": []
+  },
+  "portals": {
+    "start_xy": [],
+    "end_xy": []
+  },
+  "obstructions": [],
+  "notes": "Replace all blank geometry using tools/annotate_site.py. Confirm the required width from the applicable guidance and site classification; the example value is not an engineering prescription."
+}
